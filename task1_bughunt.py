@@ -22,3 +22,5 @@ def inventory_summary(items):
     if item["qty"] == 0:
         out += 1
     return units, round(value, 2), out
+
+
